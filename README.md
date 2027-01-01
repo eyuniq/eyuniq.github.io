@@ -7,9 +7,9 @@ Graph, sitemap and robots all point at Cloudflare.
 
 Build stamp (also at /version):
 
-content-commit: 58e17462010a4d97fd4ee16edabf796f9ee487a8
-stamp-commit: 58e17462010a4d97fd4ee16edabf796f9ee487a8
-built: 2027-01-01T13:03:53.321Z
+content-commit: d5fe6eeb01bc9e526ea271c34029f03bc8a897b8
+stamp-commit: d5fe6eeb01bc9e526ea271c34029f03bc8a897b8
+built: 2027-01-01T13:42:01.233Z
 
 The stamp-commit line is the latest commit known when the stamp was
 written; a commit cannot contain its own SHA, so the stamp commit
