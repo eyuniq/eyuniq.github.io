@@ -1,13 +1,6 @@
-# Q12 (2027-01-01): duplicate secondary routes merged into canonical pages.
-/ar/solutions /ar/services/#packages 301
-/ar/solutions/ /ar/services/#packages 301
-/en/solutions /en/services/#packages 301
-/en/solutions/ /en/services/#packages 301
-/ar/work /ar/projects/#samples 301
-/ar/work/ /ar/projects/#samples 301
-/en/work /en/projects/#samples 301
-/en/work/ /en/projects/#samples 301
-/ar/contact /ar/start/ 301
-/ar/contact/ /ar/start/ 301
-/en/contact /en/start/ 301
-/en/contact/ /en/start/ 301
+# Q12 (2027-01-01, revised): duplicate trimming is NOT applied yet.
+# solutions/work/contact are restored pages; proposed removals wait
+# for the owner's explicit yes. No redirects are active.
+# Q1: the GitHub mirror root sends visitors to canonical Cloudflare
+# via host-aware JS in the root index (same commit on both hosts;
+# _redirects here would only affect Cloudflare, so it cannot do it).

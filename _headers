@@ -14,3 +14,11 @@
 
 /api/*
   Cache-Control: no-store
+
+/version
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: no-store
+
+/version.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: no-store
