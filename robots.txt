@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /ar/admin/
+Disallow: /en/admin/
+
+Sitemap: https://eyuniq-github-io.pages.dev/sitemap.xml
