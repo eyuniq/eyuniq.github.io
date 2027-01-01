@@ -1,15 +1,15 @@
 # EYUNIQ — launch site
 
 Static launch build of the EYUNIQ platform. Canonical host: Cloudflare
-Pages at https://eyuniq-github-io.pages.dev/ — GitHub Pages
+Pages at https://eyuniqone.pages.dev/ — GitHub Pages
 (https://eyuniq.github.io/) mirrors the same commit. Canonical, Open
 Graph, sitemap and robots all point at Cloudflare.
 
 Build stamp (also at /version):
 
-content-commit: d5fe6eeb01bc9e526ea271c34029f03bc8a897b8
-stamp-commit: d5fe6eeb01bc9e526ea271c34029f03bc8a897b8
-built: 2027-01-01T13:42:01.233Z
+content-commit: 2280d8ae0a1faeb84c20af6cf3572e151e4c79cd
+stamp-commit: 2280d8ae0a1faeb84c20af6cf3572e151e4c79cd
+built: 2027-01-01T16:39:31.297Z
 
 The stamp-commit line is the latest commit known when the stamp was
 written; a commit cannot contain its own SHA, so the stamp commit
