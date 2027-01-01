@@ -13,7 +13,7 @@ var L = ar ? {
  tabs:{identity:'الهوية والتصميم',services:'الخدمات',apps:'التطبيقات',content:'المحتوى',projects:'المشاريع والأفكار',export:'التصدير والملخص'},
  saved:'حُفظ محلياً', add:'إضافة عنصر', del:'حذف', up:'رفع', down:'إنزال',
  identityH:'توكنات الهوية — معاينة حية', light:'ألوان فاتحة', dark:'ألوان داكنة', type:'الخط', space:'المسافات', radius:'الحواف', motion:'الحركة (ms)',
- preview:'معاينة', prevH:'شنو نقدرو نصايبو ليك؟', prevP:'بوستر، هوية، نص، سيرة ذاتية، صفحة تعريفية، موشن أساسي.', prevCard:'التصميم الجرافيكي', prevChips:['بوسترات','ستوريات','قوائم','بطاقات'], prevBtn:'اطلب خدمتك',
+ preview:'معاينة', prevNav:'المحتوى · الخدمات · المشاريع · التطبيقات', prevH:'شنو نقدرو نصايبو ليك؟', prevP:'بوستر، هوية، نص، سيرة ذاتية، صفحة تعريفية، موشن أساسي.', prevCard:'التصميم الجرافيكي', prevChips:['بوسترات','ستوريات','قوائم','بطاقات'], prevBtn:'اطلب خدمتك',
  exportH:'تصدير واستيراد وملخص التغييرات',
  exportP:'صدّر JSON للاحتفاظ بنسخة أو نقلها، أو استورد ملفاً سابقاً. ملخص التغييرات جاهز للنسخ: أرسله لتطبيقه على مصدر الموقع ثم نشره — التحرير هنا لا يغيّر الموقع المنشور وحده.',
  dl:'تنزيل JSON', imp:'استيراد JSON', copy:'نسخ ملخص التغييرات', copied:'نُسخ الملخص', reset:'إعادة الضبط للبيانات الحالية', resetOk:'أُعيد الضبط محلياً',
@@ -37,7 +37,7 @@ var L = ar ? {
  tabs:{identity:'Identity & Design',services:'Services',apps:'Apps',content:'Content',projects:'Projects & Ideas',export:'Export & Summary'},
  saved:'Saved locally', add:'Add item', del:'Delete', up:'Up', down:'Down',
  identityH:'Identity tokens — live preview', light:'Light colours', dark:'Dark colours', type:'Type', space:'Spacing', radius:'Radius', motion:'Motion (ms)',
- preview:'Preview', prevH:'What can we make for you?', prevP:'A poster, an identity, copy, a CV, a showcase page, basic motion.', prevCard:'Graphic design', prevChips:['Posters','Stories','Menus','Cards'], prevBtn:'Request a Service',
+ preview:'Preview', prevNav:'Media · Services · Projects · Apps', prevH:'What can we make for you?', prevP:'A poster, an identity, copy, a CV, a showcase page, basic motion.', prevCard:'Graphic design', prevChips:['Posters','Stories','Menus','Cards'], prevBtn:'Request a Service',
  exportH:'Export, import & change summary',
  exportP:'Export JSON to keep or move a copy, or import a previous file. The change summary is copy-ready: send it to be applied to the site source and published — editing here alone never changes the published site.',
  dl:'Download JSON', imp:'Import JSON', copy:'Copy change summary', copied:'Summary copied', reset:'Reset to current published data', resetOk:'Reset locally',
@@ -123,7 +123,7 @@ function buildIdentity(){
   }).join('');
   el.innerHTML='<h2>'+esc(L.identityH)+'</h2><div class="grid"><div>'+groups+'</div>'+
    '<div class="prev" id="prev"><div class="prev-in">'+
-   '<div class="prev-nav"><b>EYUNIQ</b><span>01 · 02 · 03 · 04</span><span class="prev-cta">'+esc(L.prevBtn)+'</span></div>'+
+   '<div class="prev-nav"><b>EYUNIQ</b><span>'+esc(L.prevNav)+'</span><span class="prev-cta">'+esc(L.prevBtn)+'</span></div>'+
    '<h3>'+esc(L.prevH)+'</h3><p>'+esc(L.prevP)+'</p>'+
    '<div class="prev-card"><div class="t">'+esc(L.prevCard)+'</div><div class="prev-chips">'+
    L.prevChips.map(function(c){return '<span>'+esc(c)+'</span>';}).join('')+'</div></div>'+
