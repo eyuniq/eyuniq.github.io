@@ -1,6 +1,25 @@
-# Q12 (2027-01-01, revised): duplicate trimming is NOT applied yet.
-# solutions/work/contact are restored pages; proposed removals wait
-# for the owner's explicit yes. No redirects are active.
-# Q1: the GitHub mirror root sends visitors to canonical Cloudflare
-# via host-aware JS in the root index (same commit on both hosts;
-# _redirects here would only affect Cloudflare, so it cannot do it).
+# Q12 owner decision 2027-01-01: duplicate pages deleted, never 404.
+# Cloudflare Pages 301s below; GitHub Pages serves noindex stub pages
+# at the same paths (meta refresh + JS) because it has no _redirects.
+# Best replacements (earlier mapping, not all to /start/): solutions
+# packages live in /services/#packages, work samples in
+# /projects/#samples, contact info in the single request route
+# /start/. The Instagram handle stays in every footer.
+/ar/solutions/ /ar/services/#packages 301
+/ar/solutions /ar/services/#packages 301
+/en/solutions/ /en/services/#packages 301
+/en/solutions /en/services/#packages 301
+/ar/work/ /ar/projects/#samples 301
+/ar/work /ar/projects/#samples 301
+/en/work/ /en/projects/#samples 301
+/en/work /en/projects/#samples 301
+/ar/contact/ /ar/start/ 301
+/ar/contact /ar/start/ 301
+/en/contact/ /en/start/ 301
+/en/contact /en/start/ 301
+/solutions/ /ar/services/#packages 301
+/solutions /ar/services/#packages 301
+/work/ /ar/projects/#samples 301
+/work /ar/projects/#samples 301
+/contact/ /ar/start/ 301
+/contact /ar/start/ 301
