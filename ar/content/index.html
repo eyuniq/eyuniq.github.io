@@ -6,7 +6,7 @@ const T={
 ar:{dir:"rtl",lang:"ar",
  skip:"تجاوز إلى المحتوى",
  navAria:"التنقل بين الأبعاد",
- tabs:[["المحتوى","#s1",1],["الخدمات","services.html",0],["المشاريع","projects.html",0],["مع الحباب","services.html#apps",0]],
+ tabs:[["المحتوى","#s1",1],["الخدمات","services.html",0],["المشاريع","projects.html",0],["التطبيقات","apps.html",0]],
  theme:"تبديل الوضع الليلي",langBtn:"EN",langAria:"تحويل إلى الإنجليزية",
  cta:"اطلب خدمتك",ctaNote:"راسلنا على إنستغرام",
  dim:"01",
@@ -51,7 +51,7 @@ ar:{dir:"rtl",lang:"ar",
 en:{dir:"ltr",lang:"en",
  skip:"Skip to content",
  navAria:"Dimension navigation",
- tabs:[["Media","#s1",1],["Services","services.html",0],["Projects","projects.html",0],["Maa Lhbab","services.html#apps",0]],
+ tabs:[["Media","#s1",1],["Services","services.html",0],["Projects","projects.html",0],["Apps","apps.html",0]],
  theme:"Toggle theme",langBtn:"ع",langAria:"Switch to Arabic",
  cta:"Request a Service",ctaNote:"Message us on Instagram",
  dim:"01",
@@ -270,6 +270,6 @@ function boot(){
 }
 
 addEventListener('resize',function(){if(window.__placeShell)window.__placeShell();},{passive:true});
-['ar','en'].forEach(function(lg){T[lg].tabs=T[lg].tabs.map(function(x){var h=x[1].replace('content.html','/'+lg+'/content/').replace('services.html#apps','/'+lg+'/services/#apps').replace('services.html','/'+lg+'/services/').replace('projects.html','/'+lg+'/projects/');return [x[0],h,x[2]];});});
+['ar','en'].forEach(function(lg){T[lg].tabs=T[lg].tabs.map(function(x){var h=x[1].replace('content.html','/'+lg+'/content/').replace('apps.html','/'+lg+'/apps/').replace('services.html','/'+lg+'/services/').replace('projects.html','/'+lg+'/projects/');return [x[0],h,x[2]];});});
 render(LANG);boot();
 </script></body></html>
