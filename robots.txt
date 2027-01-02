@@ -2,5 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /ar/admin/
 Disallow: /en/admin/
+Disallow: /ar/lab/
+Disallow: /en/lab/
 
 Sitemap: https://eyuniqone.pages.dev/sitemap.xml
